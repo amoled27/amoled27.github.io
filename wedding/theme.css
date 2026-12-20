@@ -8,6 +8,7 @@ body{background:var(--sage)}.ambient{background:radial-gradient(ellipse at 15% 2
 
 /* Keep the chosen palette in OS dark mode and opt out of automatic darkening. */
 :root{color-scheme:only light;accent-color:#80875B}
+html,body,.invitation-shell,input,textarea,select,button,dialog{color-scheme:only light}
 html{background:#FFFFF0}
 
 .bottom-dress-note{margin:0 22px 28px}.bottom-dress-note .dress-note{margin:0}

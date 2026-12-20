@@ -13,7 +13,7 @@ window.WeddingInvitation = (() => {
   wedding:{name:'Wedding',date:'2027-02-12',dayLabel:'Friday, 12 February 2027',timeLabel:'5:42 PM',start:'2027-02-12T17:42:00+05:30',venue:venues.marVista},
   reception:{name:'Reception',date:'2027-02-12',dayLabel:'Friday, 12 February 2027',timeLabel:'7:30 PM onwards',start:'2027-02-12T19:30:00+05:30',venue:venues.marVista}
  };
- const groups={all:['mehendi','vedaDevakarya','amodDevakarya','wedding','reception'],haldi:['vedaDevakarya','amodDevakarya','wedding','reception'],wedding:['wedding','reception'],reception:['reception']};
+ const groups={all:['mehendi','vedaDevakarya','amodDevakarya','wedding','reception'],haldi:['vedaDevakarya','amodDevakarya','wedding','reception'],veda:['vedaDevakarya','wedding','reception'],amod:['amodDevakarya','wedding','reception'],wedding:['wedding','reception'],reception:['reception']};
  const requested=new URLSearchParams(location.search).get('guests');
  const group=Object.hasOwn(groups,requested)?requested:'all';
  const eventIds=groups[group];
