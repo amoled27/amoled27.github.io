@@ -35,7 +35,8 @@
   try{
    // Include the meal choice in Message so the existing deployed receiver saves it.
    const message=response.attendance==='yes'?('Meal preference: '+(response.mealPreference==='veg'?'Veg':'Non-veg')+'\n\n'+response.message).trim():response.message;
-   await storage.save({...credentials,...response,message});
+   // Every invitation containing Mehendi uses the existing shared RSVP receiver.
+   await storage.save({...credentials,...response,group:'all',message});
    try{localStorage.setItem(responseKey,JSON.stringify({...credentials,response}));}catch{}
    status.hidden=true;showResponse(response);
   }catch(error){
